@@ -11,8 +11,8 @@ import {
   MonitorSmartphone,
   Shield,
   Sparkles,
+  Table2,
   Target,
-  Video,
   Zap,
 } from "lucide-react";
 
@@ -68,11 +68,12 @@ export const services = [
     outcome: "Best for non-technical clients who need guided support.",
   },
   {
-    icon: Video,
-    title: "Short video editing",
+    icon: Table2,
+    title: "Data cleanup and spreadsheet automation",
     description:
-      "Reels and Shorts edits with captions, trimming, pacing, music, and social-media-ready exports.",
-    outcome: "Best for creators who need clean, repeatable output.",
+      "Messy Excel/CSV cleanup, duplicate removal, formatting, PDF-to-sheet extraction, Google Forms to Sheets flows, and simple reporting helpers.",
+    outcome:
+      "Best for clients with messy data, manual reports, or repeated copy-paste work.",
   },
   {
     icon: FileText,
