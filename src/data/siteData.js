@@ -207,7 +207,6 @@ export const workSamples = [
     title: "Remote PC Cleanup Checklist",
     type: "Process document",
     sample: true,
-    image: proofAssets.pcChecklistPreview,
     description:
       "A sample checklist showing the safe process I follow for remote Windows cleanup, startup/app review, software setup, troubleshooting, and final reporting.",
     supports: ["PC cleanup and setup", "Documentation and guides"],
@@ -217,7 +216,6 @@ export const workSamples = [
     title: "Data Cleanup Demo",
     type: "Spreadsheet cleanup demo",
     sample: true,
-    image: proofAssets.dataComparisonPreview,
     description:
       "A sample messy student-records sheet cleaned by removing duplicates, standardizing names, phone numbers, emails, courses, payment statuses, and preparing a summary report.",
     supports: ["Data cleanup", "Spreadsheet automation", "Reporting helpers"],
