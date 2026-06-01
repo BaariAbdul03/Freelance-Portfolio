@@ -127,7 +127,7 @@ export const projects = [
 export const packages = [
   {
     name: "Starter Fix",
-    price: "INR 799+",
+    price: "INR 499+",
     description: "Quick bug fix, small layout change, or code task.",
     timeline: "Same day to 48h",
   },
