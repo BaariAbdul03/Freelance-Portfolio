@@ -1,6 +1,6 @@
-import { ArrowRight, Mail } from "lucide-react";
+import { ArrowRight, Download, Mail } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./icons";
-import { contact } from "../data/siteData";
+import { contact, proofAssets } from "../data/siteData";
 import { useInView } from "../hooks/useInView";
 
 const projectMailHref = `mailto:${contact.email}?subject=${encodeURIComponent(
@@ -66,6 +66,13 @@ export default function Contact() {
                 >
                   <LinkedinIcon size={16} />
                   LinkedIn
+                </a>
+                <a
+                  href={proofAssets.serviceMenuFile}
+                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-emerald-300/20 px-7 py-3.5 text-sm font-semibold text-emerald-200 transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-300/50 hover:bg-emerald-300/10 hover:text-white"
+                >
+                  <Download size={16} />
+                  Service Menu
                 </a>
               </div>
             </div>

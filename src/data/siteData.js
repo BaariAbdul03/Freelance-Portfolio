@@ -32,11 +32,26 @@ export const hero = {
 
 export const navLinks = [
   { label: "Services", href: "#services" },
-  { label: "Projects", href: "#projects" },
-  { label: "Packages", href: "#packages" },
-  { label: "Proof", href: "#trust" },
+  { label: "Work", href: "#work" },
+  { label: "Case Studies", href: "#projects" },
+  { label: "Pricing", href: "#packages" },
+  { label: "Process", href: "#trust" },
   { label: "Contact", href: "#contact" },
 ];
+
+export const proofAssets = {
+  serviceMenuFile: "/assets/proof/Abdul_Baari_Service_Menu.docx",
+  serviceMenuPreview: "/assets/proof/service-menu.png",
+  pcChecklistPdf: "/assets/proof/remote-pc-cleanup-checklist-final.pdf",
+  pcChecklistPreview: "/assets/proof/remote-pc-cleanup-checklist-cover.png",
+  dataBeforeCsv: "/assets/proof/data-cleanup-before.csv",
+  dataBeforePreview: "/assets/proof/data-cleanup-before.png",
+  dataAfterCsv: "/assets/proof/data-cleanup-after.csv",
+  dataAfterPreview: "/assets/proof/data-cleanup-after.png",
+  dataComparisonPreview: "/assets/proof/data-cleanup-comparison.png",
+  dataSummaryPdf: "/assets/proof/data-cleanup-summary.pdf",
+  dataSummaryPreview: "/assets/proof/data-cleanup-summary.png",
+};
 
 export const services = [
   {
@@ -125,36 +140,130 @@ export const projects = [
   },
 ];
 
+export const workSamples = [
+  {
+    title: "SynapseCV",
+    type: "Full-stack AI web app",
+    sample: false,
+    description:
+      "Resume intelligence platform with PDF parsing, job matching, AI scoring, saved history, API access, authentication, rate limits, and fallback handling.",
+    supports: [
+      "Full-stack web builds",
+      "AI integrations",
+      "Automation systems",
+    ],
+    links: [
+      { label: "Live Demo", href: "https://synapsecv.onrender.com" },
+      { label: "Case Study", href: "#projects" },
+      { label: "Demo Video", href: "https://youtu.be/9ax3cTnfwu4" },
+      { label: "GitHub", href: "https://github.com/BaariAbdul03/SynapseCV" },
+    ],
+  },
+  {
+    title: "Rhymic",
+    type: "Full-stack music app",
+    sample: false,
+    description:
+      "Music streaming app with React/Vite, Flask, Supabase, custom Web Audio API engine, Canvas visualizers, JWT login, TOTP 2FA, password reset, and AI recommendations.",
+    supports: [
+      "Full-stack web builds",
+      "Authentication flows",
+      "Interactive web apps",
+    ],
+    links: [
+      { label: "Live Demo", href: "https://rhymic.onrender.com" },
+      { label: "Case Study", href: "#projects" },
+      { label: "Demo Video", href: "https://youtu.be/S5M5bU9gcKM" },
+      { label: "GitHub", href: "https://github.com/BaariAbdul03/Rhymic" },
+    ],
+  },
+  {
+    title: "Lucknow Home Tutor Landing Page",
+    type: "Sample landing page",
+    sample: true,
+    description:
+      "A responsive small-business landing page sample with service sections, contact form, clear CTA, and mobile-first layout.",
+    supports: [
+      "Landing pages",
+      "Portfolio websites",
+      "Small business websites",
+    ],
+    links: [
+      { label: "View Sample", href: "https://lucknow-home-tutor.netlify.app/" },
+    ],
+  },
+  {
+    title: "Coaching Center FAQ Chatbot",
+    type: "Chatbot interface demo",
+    sample: true,
+    description:
+      "A small-business FAQ chatbot demo with chat UI, suggested questions, predefined answers, fallback response, and responsive layout.",
+    supports: ["AI integrations", "Automation systems", "Support flows"],
+    links: [
+      { label: "View Demo", href: "https://coaching-faq-assistant.netlify.app/" },
+    ],
+  },
+  {
+    title: "Remote PC Cleanup Checklist",
+    type: "Process document",
+    sample: true,
+    image: proofAssets.pcChecklistPreview,
+    description:
+      "A sample checklist showing the safe process I follow for remote Windows cleanup, startup/app review, software setup, troubleshooting, and final reporting.",
+    supports: ["PC cleanup and setup", "Documentation and guides"],
+    links: [{ label: "View Checklist", href: proofAssets.pcChecklistPdf }],
+  },
+  {
+    title: "Data Cleanup Demo",
+    type: "Spreadsheet cleanup demo",
+    sample: true,
+    image: proofAssets.dataComparisonPreview,
+    description:
+      "A sample messy student-records sheet cleaned by removing duplicates, standardizing names, phone numbers, emails, courses, payment statuses, and preparing a summary report.",
+    supports: ["Data cleanup", "Spreadsheet automation", "Reporting helpers"],
+    links: [
+      { label: "Before Sheet", href: proofAssets.dataBeforeCsv },
+      { label: "After Sheet", href: proofAssets.dataAfterCsv },
+    ],
+  },
+];
+
 export const packages = [
   {
     name: "Starter Fix",
     price: "INR 499+",
     description: "Quick bug fix, small layout change, or code task.",
-    timeline: "Same day to 48h",
+    timeline: "Onwards",
   },
   {
     name: "Landing Page",
-    price: "INR 1,499+",
+    price: "INR 1,999+",
     description: "Responsive one-page site with sections and contact CTA.",
-    timeline: "2-4 days",
+    timeline: "Onwards",
   },
   {
     name: "PC Cleanup",
-    price: "INR 299+",
+    price: "INR 499",
     description: "Remote Windows cleanup, startup review, and setup help.",
-    timeline: "30-60 min",
+    timeline: "Fixed",
   },
   {
     name: "AI Automation",
-    price: "INR 1,999+",
+    price: "INR 2,999+",
     description: "Basic AI workflow, chatbot, parser, or API integration.",
-    timeline: "3-7 days",
+    timeline: "Onwards",
   },
   {
-    name: "Short Video",
-    price: "INR 200+",
-    description: "Reel or Short with captions, cuts, music, and export.",
-    timeline: "Per video",
+    name: "Data Cleanup",
+    price: "INR 499+",
+    description: "Clean messy sheets, remove duplicates, and format reports.",
+    timeline: "Onwards",
+  },
+  {
+    name: "Docs / Guides",
+    price: "INR 299+",
+    description: "Clean PDFs, setup guides, formatting, and handoff notes.",
+    timeline: "Onwards",
   },
 ];
 

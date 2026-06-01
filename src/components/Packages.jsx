@@ -1,5 +1,5 @@
-import { ArrowRight } from "lucide-react";
-import { packages } from "../data/siteData";
+import { ArrowRight, Download } from "lucide-react";
+import { packages, proofAssets } from "../data/siteData";
 import { useInView } from "../hooks/useInView";
 
 function PackageCard({ pkg, index }) {
@@ -53,15 +53,25 @@ export default function Packages() {
           <div className="mt-4 mx-auto w-16 glow-line" />
         </div>
 
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
           {packages.map((pkg, i) => (
             <PackageCard key={pkg.name} pkg={pkg} index={i} />
           ))}
         </div>
 
-        <p className="text-center text-xs text-zinc-500 mt-8">
-          All prices are starting rates. Final quote depends on scope and complexity.
-        </p>
+        <div className="mt-8 flex flex-col items-center justify-center gap-4 text-center">
+          <p className="text-xs text-zinc-500">
+            All prices are starting rates unless marked fixed. Final quote
+            depends on scope and complexity.
+          </p>
+          <a
+            href={proofAssets.serviceMenuFile}
+            className="inline-flex items-center justify-center gap-2 rounded-lg border border-emerald-300/20 px-5 py-3 text-sm font-semibold text-emerald-200 transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-300/50 hover:bg-emerald-300/10 hover:text-white"
+          >
+            <Download size={16} />
+            Download Service Menu
+          </a>
+        </div>
       </div>
     </section>
   );

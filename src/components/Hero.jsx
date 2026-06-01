@@ -1,5 +1,5 @@
-import { ArrowRight, ChevronDown, Mail, Sparkles } from "lucide-react";
-import { contact, hero } from "../data/siteData";
+import { ArrowRight, ChevronDown, Download, Mail, Sparkles } from "lucide-react";
+import { contact, hero, proofAssets } from "../data/siteData";
 
 export default function Hero() {
   return (
@@ -58,11 +58,18 @@ export default function Hero() {
               />
             </a>
             <a
-              href="#projects"
+              href="#work"
               id="cta-projects"
               className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 px-7 py-3.5 text-sm font-semibold text-zinc-200 transition-all duration-200 hover:-translate-y-0.5 hover:border-cyan-300/50 hover:bg-white/[0.04] hover:text-white"
             >
               View Proof
+            </a>
+            <a
+              href={proofAssets.serviceMenuFile}
+              className="inline-flex items-center justify-center gap-2 rounded-lg border border-emerald-300/20 px-7 py-3.5 text-sm font-semibold text-emerald-200 transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-300/50 hover:bg-emerald-300/10 hover:text-white"
+            >
+              <Download size={16} />
+              Service Menu
             </a>
           </div>
         </div>
